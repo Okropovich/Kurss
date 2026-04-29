@@ -3,7 +3,11 @@ package pro.sky.java.course2.exam.service;
 import org.springframework.stereotype.Service;
 import pro.sky.java.course2.exam.model.Question;
 import pro.sky.java.course2.exam.repository.QuestionRepository;
-import java.util.*;
+
+import java.util.ArrayList;
+import java.util.Collection;
+import java.util.List;
+import java.util.Random;
 
 @Service("javaQuestionService")
 public class JavaQuestionService implements QuestionService {
